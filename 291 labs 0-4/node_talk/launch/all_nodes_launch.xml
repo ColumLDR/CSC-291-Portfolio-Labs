@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <node pkg="node_talk" exec="node_a" name="node_a" output="screen"/>
+    <node pkg="node_talk" exec="node_b" name="node_b" output="screen"/>
+    <node pkg="node_talk" exec="node_c" name="node_c" output="screen"/>
+</launch>
