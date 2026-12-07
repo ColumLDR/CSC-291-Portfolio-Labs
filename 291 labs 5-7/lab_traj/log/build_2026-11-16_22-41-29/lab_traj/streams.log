@@ -1,0 +1,17 @@
+[0.570s] Invoking command in '/root/ros_ws/src/lab_traj/build/lab_traj': PYTHONPATH=/root/ros_ws/src/lab_traj/build/lab_traj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros_ws/src/lab_traj/install/lab_traj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros_ws/src/lab_traj/build/lab_traj/build --no-deps symlink_data
+[0.745s] running develop
+[0.833s] running egg_info
+[0.833s] writing lab_traj.egg-info/PKG-INFO
+[0.833s] writing dependency_links to lab_traj.egg-info/dependency_links.txt
+[0.833s] writing entry points to lab_traj.egg-info/entry_points.txt
+[0.833s] writing requirements to lab_traj.egg-info/requires.txt
+[0.833s] writing top-level names to lab_traj.egg-info/top_level.txt
+[0.836s] reading manifest file 'lab_traj.egg-info/SOURCES.txt'
+[0.836s] writing manifest file 'lab_traj.egg-info/SOURCES.txt'
+[0.837s] running build_ext
+[0.837s] Creating /root/ros_ws/src/lab_traj/install/lab_traj/lib/python3.10/site-packages/lab-traj.egg-link (link to .)
+[0.838s] Installing lab_traj script to /root/ros_ws/src/lab_traj/install/lab_traj/lib/lab_traj
+[0.838s] 
+[0.838s] Installed /root/ros_ws/src/lab_traj/build/lab_traj
+[0.838s] running symlink_data
+[0.856s] Invoked command in '/root/ros_ws/src/lab_traj/build/lab_traj' returned '0': PYTHONPATH=/root/ros_ws/src/lab_traj/build/lab_traj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros_ws/src/lab_traj/install/lab_traj/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros_ws/src/lab_traj/build/lab_traj/build --no-deps symlink_data

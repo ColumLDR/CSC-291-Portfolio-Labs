@@ -1,0 +1,3 @@
+[console_scripts]
+lab_traj = lab_traj.lab_traj:main
+

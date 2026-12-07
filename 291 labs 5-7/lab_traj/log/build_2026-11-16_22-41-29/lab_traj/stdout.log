@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing lab_traj.egg-info/PKG-INFO
+writing dependency_links to lab_traj.egg-info/dependency_links.txt
+writing entry points to lab_traj.egg-info/entry_points.txt
+writing requirements to lab_traj.egg-info/requires.txt
+writing top-level names to lab_traj.egg-info/top_level.txt
+reading manifest file 'lab_traj.egg-info/SOURCES.txt'
+writing manifest file 'lab_traj.egg-info/SOURCES.txt'
+running build_ext
+Creating /root/ros_ws/src/lab_traj/install/lab_traj/lib/python3.10/site-packages/lab-traj.egg-link (link to .)
+Installing lab_traj script to /root/ros_ws/src/lab_traj/install/lab_traj/lib/lab_traj
+
+Installed /root/ros_ws/src/lab_traj/build/lab_traj
+running symlink_data

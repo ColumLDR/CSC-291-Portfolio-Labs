@@ -1,0 +1,37 @@
+[0.000000] (-) TimerEvent: {}
+[0.000538] (lab_traj) JobQueued: {'identifier': 'lab_traj', 'dependencies': OrderedDict()}
+[0.000632] (lab_traj) JobStarted: {'identifier': 'lab_traj'}
+[0.099483] (-) TimerEvent: {}
+[0.199809] (-) TimerEvent: {}
+[0.300108] (-) TimerEvent: {}
+[0.400404] (-) TimerEvent: {}
+[0.500712] (-) TimerEvent: {}
+[0.598933] (lab_traj) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/root/ros_ws/src/lab_traj/build/lab_traj/build', '--no-deps', 'symlink_data'], 'cwd': '/root/ros_ws/src/lab_traj/build/lab_traj', 'env': OrderedDict([('HOSTNAME', '079ede45d474'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/CrazySim/crazyswarm2_ws/install/crazyflie_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root/ros_ws'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/ros_ws/install:/framework/ros2_ws/install:/opt/CrazySim/crazyswarm2_ws/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('QT_X11_NO_MITSHM', '1'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/ros_ws/install/lab_waypoints:/root/ros_ws/install/lab_traj:/framework/ros2_ws/install/irm_drone_ros:/opt/CrazySim/crazyswarm2_ws/install/crazyflie_sim:/opt/CrazySim/crazyswarm2_ws/install/crazyflie_examples:/opt/CrazySim/crazyswarm2_ws/install/crazyflie_py:/opt/CrazySim/crazyswarm2_ws/install/crazyflie:/opt/CrazySim/crazyswarm2_ws/install/crazyflie_interfaces:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('PWD', '/root/ros_ws/src/lab_traj/build/lab_traj'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/ros_ws/src/lab_traj/build/lab_traj/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros_ws/src/lab_traj/install/lab_traj/lib/python3.10/site-packages:/framework:/framework:/root/ros_ws/build/lab_waypoints:/root/ros_ws/install/lab_waypoints/lib/python3.10/site-packages:/root/ros_ws/build/lab_traj:/root/ros_ws/install/lab_traj/lib/python3.10/site-packages:/framework/ros2_ws/install/irm_drone_ros/lib/python3.10/site-packages:/opt/CrazySim/crazyswarm2_ws/install/crazyflie_sim/local/lib/python3.10/dist-packages:/opt/CrazySim/crazyswarm2_ws/install/crazyflie_examples/local/lib/python3.10/dist-packages:/opt/CrazySim/crazyswarm2_ws/build/crazyflie_py:/opt/CrazySim/crazyswarm2_ws/install/crazyflie_py/lib/python3.10/site-packages:/opt/CrazySim/crazyswarm2_ws/install/crazyflie_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/framework'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/CrazySim/crazyswarm2_ws/install/crazyflie_sim:/opt/CrazySim/crazyswarm2_ws/install/crazyflie_examples:/opt/CrazySim/crazyswarm2_ws/install/crazyflie:/opt/CrazySim/crazyswarm2_ws/install/crazyflie_interfaces')]), 'shell': False}
+[0.602126] (-) TimerEvent: {}
+[0.702542] (-) TimerEvent: {}
+[0.756405] (lab_traj) StdoutLine: {'line': b'running develop\n'}
+[0.802643] (-) TimerEvent: {}
+[0.837647] (lab_traj) StdoutLine: {'line': b'running egg_info\n'}
+[0.837836] (lab_traj) StdoutLine: {'line': b'creating lab_traj.egg-info\n'}
+[0.838510] (lab_traj) StdoutLine: {'line': b'writing lab_traj.egg-info/PKG-INFO\n'}
+[0.838711] (lab_traj) StdoutLine: {'line': b'writing dependency_links to lab_traj.egg-info/dependency_links.txt\n'}
+[0.838880] (lab_traj) StdoutLine: {'line': b'writing entry points to lab_traj.egg-info/entry_points.txt\n'}
+[0.839029] (lab_traj) StdoutLine: {'line': b'writing requirements to lab_traj.egg-info/requires.txt\n'}
+[0.839148] (lab_traj) StdoutLine: {'line': b'writing top-level names to lab_traj.egg-info/top_level.txt\n'}
+[0.840358] (lab_traj) StdoutLine: {'line': b"writing manifest file 'lab_traj.egg-info/SOURCES.txt'\n"}
+[0.841393] (lab_traj) StdoutLine: {'line': b"reading manifest file 'lab_traj.egg-info/SOURCES.txt'\n"}
+[0.841862] (lab_traj) StdoutLine: {'line': b"writing manifest file 'lab_traj.egg-info/SOURCES.txt'\n"}
+[0.842901] (lab_traj) StdoutLine: {'line': b'running build_ext\n'}
+[0.843072] (lab_traj) StdoutLine: {'line': b'Creating /root/ros_ws/src/lab_traj/install/lab_traj/lib/python3.10/site-packages/lab-traj.egg-link (link to .)\n'}
+[0.843614] (lab_traj) StdoutLine: {'line': b'Installing lab_traj script to /root/ros_ws/src/lab_traj/install/lab_traj/lib/lab_traj\n'}
+[0.844454] (lab_traj) StdoutLine: {'line': b'\n'}
+[0.844642] (lab_traj) StdoutLine: {'line': b'Installed /root/ros_ws/src/lab_traj/build/lab_traj\n'}
+[0.844724] (lab_traj) StdoutLine: {'line': b'running symlink_data\n'}
+[0.844777] (lab_traj) StdoutLine: {'line': b'creating /root/ros_ws/src/lab_traj/install/lab_traj/share/ament_index\n'}
+[0.844973] (lab_traj) StdoutLine: {'line': b'creating /root/ros_ws/src/lab_traj/install/lab_traj/share/ament_index/resource_index\n'}
+[0.845312] (lab_traj) StdoutLine: {'line': b'creating /root/ros_ws/src/lab_traj/install/lab_traj/share/ament_index/resource_index/packages\n'}
+[0.845702] (lab_traj) StdoutLine: {'line': b'symbolically linking /root/ros_ws/src/lab_traj/build/lab_traj/resource/lab_traj -> /root/ros_ws/src/lab_traj/install/lab_traj/share/ament_index/resource_index/packages\n'}
+[0.845821] (lab_traj) StdoutLine: {'line': b'symbolically linking /root/ros_ws/src/lab_traj/build/lab_traj/package.xml -> /root/ros_ws/src/lab_traj/install/lab_traj/share/lab_traj\n'}
+[0.863583] (lab_traj) CommandEnded: {'returncode': 0}
+[0.872522] (lab_traj) JobEnded: {'identifier': 'lab_traj', 'rc': 0}
+[0.873344] (-) EventReactorShutdown: {}
